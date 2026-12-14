@@ -10,3 +10,4 @@
 
 ## Navigation
 - [Recent Incident History] (./incidents.html)
+- [Scheduled Maintenance Windows] (./maintenance.html)
