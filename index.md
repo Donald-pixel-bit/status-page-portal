@@ -11,3 +11,4 @@
 ## Navigation
 - [Recent Incident History](./incidents.html)
 - [Scheduled Maintenance Windows](./maintenance.html)
+- [Status Alert Subscriptions](./subscriptions.html)
