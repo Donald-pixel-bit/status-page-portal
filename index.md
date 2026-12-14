@@ -9,5 +9,5 @@
 | Billing & Ledger Service | Primary Cluster | Operational |
 
 ## Navigation
-- [Recent Incident History] (./incidents.html)
-- [Scheduled Maintenance Windows] (./maintenance.html)
+- [Recent Incident History](./incidents.html)
+- [Scheduled Maintenance Windows](./maintenance.html)
