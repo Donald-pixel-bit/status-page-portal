@@ -5,4 +5,4 @@
 - **Impact:** Outgoing event deliveries delayed by up to 45 seconds.
 - **Resolution:** Scaled background consumer workers and cleared backlog.
 
-[Return to System Status Home] (./index.html)
+[Return to System Status Home](./index.html)
